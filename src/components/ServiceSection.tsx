@@ -3,7 +3,13 @@ const services = [
   {
     title: "Pest Control",
     description: "Professional pest treatment for your home.",
-    image: "/images/pest-control.jpg",
+    image: "/images/pest-control.png",
+    href: "#contact",
+  },
+  {
+    title: "Househelp",
+    description: "Reliable househelp for your daily needs.",
+    image: "/images/househelp.png",
     href: "#contact",
   },
   {
@@ -15,13 +21,13 @@ const services = [
   {
     title: "Doorstep Car Cleaning",
     description: "Convenient car cleaning at your doorstep.",
-    image: "/images/car-cleaning.jpg",
+    image: "/images/car-cleaning.png",
     href: "#contact",
   },
   {
     title: "Home Cleaning",
     description: "Reliable cleaning for a fresher home.",
-    image: "/images/home-cleaning.jpg",
+    image: "/images/home-cleaning.png",
     href: "#contact",
   },
   {
@@ -33,19 +39,19 @@ const services = [
   {
     title: "Plumbing",
     description: "Help with everyday plumbing needs.",
-    image: "/images/plumbing.jpg",
+    image: "/images/plumbing.png",
     href: "#contact",
   },
   {
     title: "Electrician",
     description: "Electrical repairs and installations.",
-    image: "/images/electrician.jpg",
+    image: "/images/electrician.png",
     href: "#contact",
   },
   {
     title: "Geyser Service",
     description: "Geyser inspection and maintenance.",
-    image: "/images/geyser.jpg",
+    image: "/images/geyser.png",
     href: "#contact",
   },
 ];
